@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/shoes_shop/static/css/main.7e4b444b.css",
+    "main.js": "/shoes_shop/static/js/main.2e229de5.js",
+    "static/js/453.55b63d3c.chunk.js": "/shoes_shop/static/js/453.55b63d3c.chunk.js",
+    "static/media/bg1.jpg": "/shoes_shop/static/media/bg1.671f8ec061379d63fe27.jpg",
+    "index.html": "/shoes_shop/index.html",
+    "main.7e4b444b.css.map": "/shoes_shop/static/css/main.7e4b444b.css.map",
+    "main.2e229de5.js.map": "/shoes_shop/static/js/main.2e229de5.js.map",
+    "453.55b63d3c.chunk.js.map": "/shoes_shop/static/js/453.55b63d3c.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7e4b444b.css",
+    "static/js/main.2e229de5.js"
+  ]
+}
